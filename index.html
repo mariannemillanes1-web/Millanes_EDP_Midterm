@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Marianne ♡ Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="overlay" class="overlay"></div>
+
+<aside id="sidebar" class="sidebar" aria-hidden="true">
+<div class="sideTop">
+<div class="brand">
+<div class="brandMark">♡</div>
+<div class="brandText">
+<div class="brandName">Marianne Millanes</div>
+<div class="brandRole">Student • Creator • Editor</div>
+</div>
+</div>
+<button id="closeBtn" class="iconBtn" type="button" aria-label="Close sidebar">✕</button>
+</div>
+
+<nav class="sideNav">
+<a class="sideLink" href="#hero" data-section="hero">Home</a>
+<a class="sideLink" href="#about" data-section="about">About</a>
+<a class="sideLink" href="#projects" data-section="projects">Projects</a>
+<a class="sideLink" href="#featured" data-section="featured">Video</a>
+<a class="sideLink" href="#skills" data-section="skills">Skills</a>
+<a class="sideLink" href="#contact" data-section="contact">Contact</a>
+</nav>
+
+<div class="sideFooter">
+<button id="themeBtn" class="pillBtn" type="button">Light / Dark</button>
+</div>
+</aside>
+
+<header class="topbar">
+<button id="menuBtn" class="menuBtn" type="button" aria-label="Open sidebar">
+<span class="menuIcon"><span></span></span>
+</button>
+<div class="topTitle">student portfolio ♡</div>
+<div class="topHint">scroll • click • hover • keys</div>
+</header>
+
+<main>
+
+<section id="hero" class="hero">
+<div id="heroBg" class="heroBg"></div>
+<div class="wrap heroWrap">
+<div class="heroCard">
+<div class="heroLeft">
+<div class="badge reveal">Event-driven interactions • Smooth UI</div>
+<h1 class="heroTitle reveal">Hi, I’m <span class="accent">Marianne</span> ♡</h1>
+<p class="heroSub reveal">
+I’m a student who loves making clean, cute, and organized websites. I also enjoy editing and designing in a simple, aesthetic way.
+</p>
+<div class="heroActions reveal">
+<a class="primaryBtn" href="#projects">See Projects</a>
+<a class="ghostBtn" href="#contact">Contact</a>
+</div>
+<div class="heroMini reveal">
+<div class="miniPill">parallax scroll</div>
+<div class="miniPill">smart sidebar</div>
+<div class="miniPill">hover preview</div>
+<div class="miniPill">auto video</div>
+</div>
+</div>
+
+<div class="heroRight">
+<div class="photoWrap reveal">
+<img class="photo" src="profile.jpg" alt="My photo" />
+</div>
+<div class="note reveal">
+<div class="noteTitle">Quick note</div>
+<div class="noteText">Use Arrow Up/Down to jump sections. Press ESC to close panels.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="wrap">
+<div class="sectionHead center reveal">
+<h2>About</h2>
+<p>
+I’m currently improving my skills in web development and content creation. I like projects that feel easy to use and visually soft.
+</p>
+</div>
+
+<div class="grid2">
+<div class="softCard reveal">
+<div class="softTitle">What I’m good at</div>
+<ul class="softList">
+<li>clean layouts and spacing</li>
+<li>simple UI interactions</li>
+<li>basic editing and design workflow</li>
+</ul>
+</div>
+
+<div class="softCard reveal">
+<div class="softTitle">What I’m practicing</div>
+<ul class="softList">
+<li>responsive sections</li>
+<li>better typography</li>
+<li>more real projects for my portfolio</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<div class="wrap">
+<div class="sectionHead center reveal">
+<h2>Projects</h2>
+<p>Hover a card to preview. Click to open details.</p>
+</div>
+
+<div class="grid3">
+<button class="projCard reveal" type="button"
+data-title="GlowUp Planner"
+data-desc="A student-friendly planner layout with clean sections, soft colors, and simple navigation."
+data-tags="ui,layout,responsive">
+<div class="projTop">
+<div class="projMark">♡</div>
+<div class="projName">GlowUp Planner</div>
+</div>
+<div class="projHint">hover to preview</div>
+</button>
+
+<button class="projCard reveal" type="button"
+data-title="Job Tracker"
+data-desc="A tracker-style page focusing on clarity, structure, and organized information."
+data-tags="crud,ui,tables">
+<div class="projTop">
+<div class="projMark">♡</div>
+<div class="projName">Job Tracker</div>
+</div>
+<div class="projHint">hover to preview</div>
+</button>
+
+<button class="projCard reveal" type="button"
+data-title="Portfolio Website"
+data-desc="A single page portfolio with event-driven features like parallax, sidebar, and observers."
+data-tags="events,ux,animations">
+<div class="projTop">
+<div class="projMark">♡</div>
+<div class="projName">Portfolio Website</div>
+</div>
+<div class="projHint">hover to preview</div>
+</button>
+</div>
+
+<div class="previewBox reveal">
+<div class="previewLabel">Preview</div>
+<div id="previewTitle" class="previewTitle">Hover a project</div>
+<div id="previewDesc" class="previewDesc">Project details will appear here.</div>
+<div id="previewTags" class="tagRow"></div>
+</div>
+</div>
+</section>
+
+<section id="featured" class="section">
+<div class="wrap">
+<div class="sectionHead center reveal">
+<h2>Featured Video</h2>
+<p>Auto plays when visible, pauses when not visible.</p>
+</div>
+
+<div id="videoWrap" class="videoWrap reveal">
+<video id="featuredVideo" class="video" controls preload="metadata">
+<source src="sample.mp4" type="video/mp4" />
+</video>
+<div class="videoGlow"></div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section">
+<div class="wrap">
+<div class="sectionHead center reveal">
+<h2>Skills</h2>
+<p>Simple tools I use as a student.</p>
+</div>
+
+<div class="chipRow">
+<div class="chip reveal">HTML</div>
+<div class="chip reveal">CSS</div>
+<div class="chip reveal">JavaScript</div>
+<div class="chip reveal">Canva</div>
+<div class="chip reveal">Figma</div>
+<div class="chip reveal">Editing basics</div>
+</div>
+</div>
+</section>
+
+<section id="contact" class="section">
+<div class="wrap">
+<div class="sectionHead center reveal">
+<h2>Contact</h2>
+<p>This form is a demo output.</p>
+</div>
+
+<form id="contactForm" class="form reveal">
+<div class="formRow">
+<label class="label" for="name">Name</label>
+<input class="input" id="name" type="text" placeholder="Your name" required />
+</div>
+<div class="formRow">
+<label class="label" for="email">Email</label>
+<input class="input" id="email" type="email" placeholder="you@email.com" required />
+</div>
+<div class="formRow">
+<label class="label" for="message">Message</label>
+<textarea class="input area" id="message" placeholder="Write your message" required></textarea>
+</div>
+<button class="primaryBtn" type="submit">Send</button>
+<div id="formStatus" class="status"></div>
+</form>
+
+<div class="footer">
+<div>© <span id="year"></span> Marianne</div>
+<div class="footerHint">Arrow Up/Down • ESC closes sidebar</div>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<div id="modal" class="modal" aria-hidden="true">
+<div class="modalCard" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modalTop">
+<div id="modalTitle" class="modalTitle"></div>
+<button id="modalClose" class="iconBtn" type="button" aria-label="Close modal">✕</button>
+</div>
+<div class="modalBody">
+<div id="modalDesc" class="modalDesc"></div>
+<div id="modalTags" class="tagRow"></div>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
